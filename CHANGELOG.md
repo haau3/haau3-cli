@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.14](https://github.com/haau3/haau3-cli/compare/v0.1.13...v0.1.14) (2026-12-08)
+
+
+### Bug Fixes
+
+* the command line runs on @haau3/sdk 0.5.6 ([#35](https://github.com/haau3/haau3-cli/issues/35)) ([fed98c4](https://github.com/haau3/haau3-cli/commit/fed98c42ac15d2459677f4a5bc0b4b91de203f97))
+
 ## [0.1.13](https://github.com/haau3/haau3-cli/compare/v0.1.12...v0.1.13) (2026-11-30)
 
 

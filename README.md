@@ -255,7 +255,7 @@ The document:
 {
   "formatVersion": "1.3",
   "cli": "haau3",
-  "cliVersion": "0.1.13",
+  "cliVersion": "0.1.14",
   "command": null,
   "ok": false,
   "environment": null,
