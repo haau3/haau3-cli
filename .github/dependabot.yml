@@ -12,6 +12,11 @@ updates:
       timezone: America/New_York
     cooldown:
       default-days: 3
+    # release-please reads each squash-merged title: a bump that reaches what users install is a
+    # fix and releases a patch; a development-only bump is a chore and releases nothing.
+    commit-message:
+      prefix: "fix(deps)"
+      prefix-development: "chore(deps-dev)"
     versioning-strategy: increase
     groups:
       npm-minor-and-patch:
@@ -38,6 +43,9 @@ updates:
       timezone: America/New_York
     cooldown:
       default-days: 3
+    # Workflow changes release nothing.
+    commit-message:
+      prefix: "ci"
     groups:
       github-actions:
         patterns: ["*"]
