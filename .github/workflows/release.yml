@@ -33,7 +33,7 @@ jobs:
     steps:
       - name: Mint haau3-bot's token
         id: token
-        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
         with:
           client-id: ${{ vars.HAAU3_BOT_CLIENT_ID }}
           private-key: ${{ secrets.HAAU3_BOT_PRIVATE_KEY }}
@@ -43,7 +43,7 @@ jobs:
           permission-issues: write
       - name: release-please
         id: release
-        uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 # v5.0.0
+        uses: googleapis/release-please-action@27f1e904f8f8f51ba798e71484ab92895a74d0dc # v5.0.4
         with:
           token: ${{ steps.token.outputs.token }}
           config-file: release-please-config.json
@@ -78,7 +78,7 @@ jobs:
           persist-credentials: false
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
       # Node 24's npm (11.19) can stage over OIDC, which needs npm 11.15 or newer; Node 22's cannot.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "24"
           cache: pnpm
